@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-24/102/pixhawk/.c57f187425c30181e31cd002ba1d68ae5b815bac-audit.json",
+    "files": [
+        {
+            "date": 1764040658542,
+            "name": "logger/2025-11-24/102/pixhawk/SENSOR_OFFSETS-2025-11-24-22.log",
+            "hash": "1c29f2921e86db88847996a794a02a4595e7c3a2af6c87646d2c2239bcae12a4"
+        }
+    ],
+    "hashType": "sha256"
+}

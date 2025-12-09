@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-24/12/pixhawk/.83017e19982cb0e1744be666ddd5ebbd71595317-audit.json",
+    "files": [
+        {
+            "date": 1764005104900,
+            "name": "logger/2025-11-24/12/pixhawk/RADIO_STATUS-2025-11-24-12.log",
+            "hash": "c9c63bcd2cac52f24c0e706d06c46ee1adda3147bdca6a18fded924d90dd58cb"
+        }
+    ],
+    "hashType": "sha256"
+}

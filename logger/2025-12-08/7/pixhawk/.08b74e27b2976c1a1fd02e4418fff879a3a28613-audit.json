@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-12-08/7/pixhawk/.08b74e27b2976c1a1fd02e4418fff879a3a28613-audit.json",
+    "files": [
+        {
+            "date": 1765213946996,
+            "name": "logger/2025-12-08/7/pixhawk/SCALED_IMU3-2025-12-08-12.log",
+            "hash": "df659c73f3e94de4422789d895eda7ba73f9a8ff77680898d4962c6cb0f6a3ed"
+        }
+    ],
+    "hashType": "sha256"
+}

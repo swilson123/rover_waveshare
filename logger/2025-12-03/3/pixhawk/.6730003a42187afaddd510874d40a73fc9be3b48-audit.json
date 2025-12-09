@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-12-03/3/pixhawk/.6730003a42187afaddd510874d40a73fc9be3b48-audit.json",
+    "files": [
+        {
+            "date": 1764789622275,
+            "name": "logger/2025-12-03/3/pixhawk/DISTANCE_SENSOR-2025-12-03-14.log",
+            "hash": "25c9167d6606dc63890d8e5fc31effb481b1cf11e9dde720db3ada57b26d1122"
+        }
+    ],
+    "hashType": "sha256"
+}

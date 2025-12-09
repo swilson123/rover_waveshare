@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-24/102/.688c57fd29858fff76c0bd9a685cd81ee2ee1ca8-audit.json",
+    "files": [
+        {
+            "date": 1764040658516,
+            "name": "logger/2025-11-24/102/update_mav_mode-2025-11-24-22.log",
+            "hash": "38a1c0b03cf17e52d4103f17ba0d5527a5b9a244b18feefc9bca52f117af6793"
+        }
+    ],
+    "hashType": "sha256"
+}

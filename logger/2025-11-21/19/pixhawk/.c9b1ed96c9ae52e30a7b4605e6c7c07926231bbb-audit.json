@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-21/19/pixhawk/.c9b1ed96c9ae52e30a7b4605e6c7c07926231bbb-audit.json",
+    "files": [
+        {
+            "date": 1763760967428,
+            "name": "logger/2025-11-21/19/pixhawk/BATTERY_STATUS-2025-11-21-16.log",
+            "hash": "88081181fe24ccb141e726ff9143cd3d3a27baa2755c315c2916e8d4f29c374e"
+        }
+    ],
+    "hashType": "sha256"
+}

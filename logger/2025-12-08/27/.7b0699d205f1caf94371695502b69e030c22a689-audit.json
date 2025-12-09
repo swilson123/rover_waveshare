@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-12-08/27/.7b0699d205f1caf94371695502b69e030c22a689-audit.json",
+    "files": [
+        {
+            "date": 1765227279430,
+            "name": "logger/2025-12-08/27/send_message-2025-12-08-15.log",
+            "hash": "34358a7ebf3844d8f08a2cdd4606d5b8d96c24d342bd5ff61a499db63d27c5e9"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-24/12/pixhawk/.a543673c5befb634e08cbad993ce57e0664f9508-audit.json",
+    "files": [
+        {
+            "date": 1764005104881,
+            "name": "logger/2025-11-24/12/pixhawk/PARAM_ACK-2025-11-24-12.log",
+            "hash": "39250a6354a1c0d8e7a388d9ad6f4f794fd74defc48ab3038470da18bf073da8"
+        }
+    ],
+    "hashType": "sha256"
+}

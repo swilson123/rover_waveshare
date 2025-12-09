@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-21/8/pixhawk/.3830e4a92f96abec91fa706c7f00cb3879f900a7-audit.json",
+    "files": [
+        {
+            "date": 1763753226413,
+            "name": "logger/2025-11-21/8/pixhawk/TERRAIN_REPORT-2025-11-21-14.log",
+            "hash": "e90990652514e2e06bb5186c5722556b90cbcc8c5e72b608b5d3fa63b6a97a6e"
+        }
+    ],
+    "hashType": "sha256"
+}

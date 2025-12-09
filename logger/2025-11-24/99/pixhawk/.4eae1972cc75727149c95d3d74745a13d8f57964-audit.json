@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-24/99/pixhawk/.4eae1972cc75727149c95d3d74745a13d8f57964-audit.json",
+    "files": [
+        {
+            "date": 1764039282360,
+            "name": "logger/2025-11-24/99/pixhawk/ATTITUDE_QUATERNION-2025-11-24-21.log",
+            "hash": "d905f043df818d8c730edeb08fe591a4780c74b1c2b97f016ae704f076195c7b"
+        }
+    ],
+    "hashType": "sha256"
+}

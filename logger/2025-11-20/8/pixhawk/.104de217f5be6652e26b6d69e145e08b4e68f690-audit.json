@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-20/8/pixhawk/.104de217f5be6652e26b6d69e145e08b4e68f690-audit.json",
+    "files": [
+        {
+            "date": 1763669474844,
+            "name": "logger/2025-11-20/8/pixhawk/AUTOPILOT_VERSION-2025-11-20-15.log",
+            "hash": "f9449ed941d424bba007b5a6d439e89e290541996f673fc854ea6a5481b479fb"
+        }
+    ],
+    "hashType": "sha256"
+}

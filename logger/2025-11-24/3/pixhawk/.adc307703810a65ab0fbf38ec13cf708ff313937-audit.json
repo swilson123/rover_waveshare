@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-11-24/3/pixhawk/.adc307703810a65ab0fbf38ec13cf708ff313937-audit.json",
+    "files": [
+        {
+            "date": 1764000706682,
+            "name": "logger/2025-11-24/3/pixhawk/MEMINFO-2025-11-24-11.log",
+            "hash": "76fead08eb8f191dfcd67293230c9e4687afca3176dc1e0bbeb0be05b624620d"
+        }
+    ],
+    "hashType": "sha256"
+}

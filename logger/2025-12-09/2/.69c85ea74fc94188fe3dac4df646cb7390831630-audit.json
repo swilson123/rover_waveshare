@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-12-09/2/.69c85ea74fc94188fe3dac4df646cb7390831630-audit.json",
+    "files": [
+        {
+            "date": 1765305851368,
+            "name": "logger/2025-12-09/2/rover_message_handler-2025-12-09-13.log",
+            "hash": "0c87bf2cb9b9f3912eaa66422d63a3be2b4ea866f8c8b82279c6bdddf054a002"
+        }
+    ],
+    "hashType": "sha256"
+}

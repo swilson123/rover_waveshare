@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-12-08/23/.30bba488b0297f4c78f71a0da92667d8defac472-audit.json",
+    "files": [
+        {
+            "date": 1765224699831,
+            "name": "logger/2025-12-08/23/serialports-2025-12-08-15.log",
+            "hash": "2d07509879d768e29d2a4141b9f3feae4e14235a95d387fcf4c52afc5c169a0b"
+        }
+    ],
+    "hashType": "sha256"
+}

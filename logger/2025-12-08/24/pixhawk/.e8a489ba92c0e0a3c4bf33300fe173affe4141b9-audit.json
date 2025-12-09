@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "logger/2025-12-08/24/pixhawk/.e8a489ba92c0e0a3c4bf33300fe173affe4141b9-audit.json",
+    "files": [
+        {
+            "date": 1765224699811,
+            "name": "logger/2025-12-08/24/pixhawk/RANGEFINDER-2025-12-08-15.log",
+            "hash": "b05db9bb9fb284b7f08aca5e7b61db39e2bb87ded3dc7a9e0161ee47357254f6"
+        }
+    ],
+    "hashType": "sha256"
+}
