@@ -95,7 +95,8 @@ const rover = {
     comName: "/dev/ttyAMA2",
   },
   rc_contoller: {
-    pause_cmd: false
+    pause_cmd: false,
+    connected: false
   },
   flight_mode_trigger: null,
   sitl: {
